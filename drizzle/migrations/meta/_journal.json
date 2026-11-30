@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795691997472,
+      "tag": "0000_cloud_family_trees",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1795780971222,
+      "tag": "0001_tree_versions_activity_log",
+      "breakpoints": true
+    }
+  ]
+}
